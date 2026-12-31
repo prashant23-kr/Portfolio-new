@@ -21,7 +21,7 @@ function controls(id,labels,run){
 }
 controls('tiers',['All','Heavy','Regular','Light'],(name,i)=>{
  document.getElementById('value').innerHTML='<strong>'+[96,24,48,24][i]+'</strong>'+name+' · '+[100,25,50,25][i]+'%';
- document.getElementById('ring').style.background='conic-gradient('+['#cdf571','#67d6c1','#bbacf9'].map((c,j)=>(i&&i!==j+1?'#315952':c)+[' 0 25%',' 25% 75%',' 75% 100%'][j]).join(',')+')'
+ document.getElementById('ring').style.background='conic-gradient('+['#f4dfb9','#c89860','#b58b83'].map((c,j)=>(i&&i!==j+1?'#514539':c)+[' 0 25%',' 25% 75%',' 75% 100%'][j]).join(',')+')'
 });
 let category='All';
 const searchBox=document.getElementById('search');

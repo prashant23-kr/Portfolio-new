@@ -21,14 +21,6 @@ h3{font-size:32px}
 p,#count{color:var(--sub);max-width:50ch}
 header>div p{font-size:19px;margin:25px 0 30px}
 small{font:600 12px/1.7 monospace;letter-spacing:1.3px;text-transform:uppercase}
-aside{width:44%;padding:32px 12px;background:radial-gradient(ellipse at top,#43372b,#241f1a 75%);border:1px solid #62503d;color:#f8ecdb;--gold:#e9c995;--line:#73644f;--action:#f0dec2;--label:#241c14;border-radius:26px;text-align:center;box-shadow:0 22px 44px #100b061f}
-aside .row{justify-content:center;gap:7px}
-aside button{padding:8px 13px}
-aside p{color:#d6c7b4;margin:16px auto 0;font-size:15px}
-#ring,#value{display:grid;place-items:center;aspect-ratio:1;border-radius:50%}
-#ring{width:min(235px,58vw);margin:28px auto;transform:rotate(-45deg)}
-#value{transform:rotate(45deg);width:77%;align-content:center;background:#26211d;font-size:14px}
-strong{font:54px Georgia}
 section,footer{border-top:1px solid var(--line);padding:52px 0}
 #search{width:min(100%,360px);color:inherit;margin:8px 0 18px;background:var(--panel)}
 #search::placeholder{color:var(--sub)}
@@ -46,3 +38,18 @@ footer a{overflow-wrap:anywhere}
 @media(max-width:930px){header>div,aside{width:100%}header{gap:36px}}
 @media(max-width:690px){main{grid-template-columns:1fr}nav{gap:10px;font-size:14px}nav b{font-size:19px}button,nav button,#tiers button{font-size:13px;padding:8px 10px}article{padding:22px}h1{font-size:19vw}h3{font-size:28px}footer div{min-width:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}article:hover{transform:none}}
+
+body.dark{--bg:#0a111b;--panel:#101d2b;--line:#28394a;--fg:#eef6ff;--sub:#b0c2d5;--gold:#62e6cb;--action:var(--gold);--label:#06241e}
+nav button{margin-left:auto;padding:6px 13px}
+header{text-align:center;background:radial-gradient(ellipse at center,#24bca912,transparent 72%)}
+header>div{width:100%}
+header .row{justify-content:center}
+header>div p{margin:22px auto 30px;max-width:57ch;text-wrap:balance}
+h1,h2,h3{font-family:Arial,sans-serif;font-weight:700}
+h1{font-size:clamp(40px,10vw,116px);letter-spacing:-.065em;line-height:1.05}
+h1 span{display:block;font-size:.45em;letter-spacing:-.04em;margin-top:12px}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:26px}
+article{border-radius:12px}
+@media(min-width:850px){#work{position:relative}#search{position:absolute;right:0;top:85px}}
+@media(max-width:500px){header>div p{font-size:16px}header .row{gap:8px}.btn{padding:10px 13px}}

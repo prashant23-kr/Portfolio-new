@@ -53,3 +53,17 @@ h3{font-size:26px}
 article{border-radius:12px}
 @media(min-width:850px){#work{position:relative}#search{position:absolute;right:0;top:85px}}
 @media(max-width:500px){header>div p{font-size:16px}header .row{gap:8px}.btn{padding:10px 13px}}
+
+header{padding:clamp(44px,5vw,70px) 0}
+.impact{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;background:var(--panel);padding:clamp(22px,4vw,48px);border-radius:20px;border:1px solid var(--line);margin-bottom:52px}
+.impact h2{font-size:clamp(28px,3vw,40px)}
+.impact a{color:var(--gold);font-weight:bold}
+.plot .row,.legend{display:flex;justify-content:space-between}
+.track{background:#ff986f;border-radius:6px;overflow:hidden;margin:26px 0 18px}
+.track div{height:30px;background:var(--gold);border-right:3px solid var(--panel)}
+.legend{font-size:15px;color:var(--sub)}
+.legend strong{display:block;color:var(--gold);font-size:38px;letter-spacing:-.04em}
+.legend div+div{text-align:right}
+.legend div+div strong{color:#aa431b}
+.dark .legend div+div strong{color:#ff986f}
+@media(max-width:800px){.impact{grid-template-columns:1fr;gap:26px}.plot{border-top:1px solid var(--line);padding-top:20px}}

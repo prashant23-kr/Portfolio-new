@@ -8,7 +8,9 @@
   },
   "dependencies": {
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/fraunces": "6.0.3"
   },
   "devDependencies": {
     "vite": "^7.3.0"

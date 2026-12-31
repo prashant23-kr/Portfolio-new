@@ -31,11 +31,26 @@ function Projects(){
  <a href={'https://github.com/prashant23-kr/'+repo} target="_blank" rel="noopener">View on GitHub ↗</a></article>)}</main>
  </>
 }
+function Impact(){
+ const [percent,toggle]=useState(false)
+ const [data,set]=useState({donated:355,distributed:328,wasted:27,wasteShare:7.6})
+ React.useEffect(()=>{fetch('/api/impact').then(r=>r.json()).then(d=>{if(d.distributed+d.wasted===d.donated && d.donated>0)set(d)}).catch(()=>{})},[])
+ const {donated,distributed,wasted,wasteShare}=data
+ return <div className="impact">
+ <div><small>Featured analysis · AccioJob hackathon</small>
+ <h2>Where did the donated food go?</h2>
+ <p>Of {donated} donated, {wasted} went to waste. I’d compare pickup times by location to see where a faster handoff might help.</p>
+ <a href="https://github.com/prashant23-kr/food-waste-management-system">View the team project ↗</a></div>
+ <div className="plot"><div className="row"><b>Donation outcomes</b><button aria-pressed={percent} onClick={()=>toggle(!percent)}>{percent?'Show counts':'Show %'}</button></div>
+ <div className="track" aria-hidden="true"><div style={{width:(100-wasteShare)+'%'}}/></div>
+ <div className="legend" aria-live="polite"><div>Distributed<strong>{percent?(100-wasteShare).toFixed(1)+'%':distributed}</strong></div><div>Wasted<strong>{percent?wasteShare+'%':wasted}</strong></div></div></div>
+ </div>
+}
 function App(){
  return <>
 <nav id="top"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><button aria-label="Toggle theme" onClick={()=>document.body.classList.toggle('dark')}>◐</button></nav>
-<header><div><small>Gorakhpur, India</small><h1>Prashant Kumar<span> Data Analyst</span></h1><p>I analyze sales trends and customer churn with SQL, Python and Excel, then build Power BI dashboards to show where performance changes.</p><div className="row"><a className="btn primary" href="#work">Explore my work ↓</a><a className="btn" href="https://github.com/prashant23-kr">GitHub ↗</a></div></div>
-</header>
+<header><div><small>Gorakhpur, India</small><h1>Prashant Kumar<span> Data Analyst</span></h1><p>I use SQL and Python to investigate sales and customer churn, then build Excel and Power BI dashboards to help teams decide where to act.</p><div className="row"><a className="btn primary" href="#work">Explore my work ↓</a><a className="btn" href="https://github.com/prashant23-kr">GitHub ↗</a></div></div>
+</header><Impact/>
 <section id="work"><small>01 / Portfolio</small><h2>Selected work</h2><Projects/></section>
 <section id="about"><small>02 / Experience</small><h2>Data Analyst Intern</h2><b>AccioJob · Noida · September 2026 – Present</b><p>I review weekly student performance, flag inconsistent records and report engagement trends to help my team prioritize support. I also conduct Excel and SQL mock interviews and lead SQL debugging sessions.</p><h3>Education</h3>B.Tech in Computer Science & Engineering · Buddha Institute of Technology<div id="skills"><div><b>SQL</b><p>Joins, CTEs, window functions and customer segmentation</p></div><div><b>Python</b><p>Cleaning, merging and exploring data with pandas and NumPy</p></div><div><b>Power BI</b><p>Power Query transformations, DAX measures and dashboards</p></div><div><b>Excel</b><p>Lookups, PivotTables, charts and slicers</p></div></div></section>
 <footer id="contact"><div><small>03 / Contact</small><h2>Let’s talk data.</h2><a href="mailto:prashant.kumar3948@gmail.com">prashant.kumar3948@gmail.com ↗</a></div><a className="btn" href="https://www.linkedin.com/in/prashant-kumar238/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>

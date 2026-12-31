@@ -5,7 +5,7 @@ import {createRoot} from 'react-dom/client'
 
 const projects=[
 ['E-Commerce Analytics','e-commerce-analytics-project','Excel · PostgreSQL · Power BI','How do UK retail sales vary by market and month?','I cleaned invoice data in Excel, queried sales in PostgreSQL and built a dashboard with country and invoice-date filters.'],
-['VirtuBox E-Commerce Data Analysis','VirtuBox-Ecommerce-Data-Analysis','Python · Excel · Looker Studio','Which categories drive revenue on the Olist marketplace?','I joined Olist orders with product and payment records, compared category revenue and tracked late deliveries. Revenue alone cannot establish profitability.'],
+['E-Commerce Sales Data Analysis','VirtuBox-Ecommerce-Data-Analysis','Python · Excel · Looker Studio','Which categories drive revenue on the Olist marketplace?','I joined Olist orders with product and payment records, compared category revenue and tracked late deliveries. Revenue alone cannot establish profitability.'],
 ['Customer Churn Analysis','Customer-Churn-Analysis','Excel · Python · MySQL · Power BI','Which customer groups have higher churn rates?','I used pandas to explore retention, joined customer records in MySQL and compared contract types and payment methods in Power BI.'],
 ['Music Streaming SQL Analysis','music-streaming-sql-analysis','MySQL','How concentrated is listening activity?','Across 28 SQL questions, I used NTILE(4) to group 96 listeners by play count. The most active listener accounted for 10.1% of plays.'],
 ['Uber Power BI Dashboard','Uber-powerbi-dashboard','Power BI','How do bookings and revenue vary by vehicle type?','I built interactive views of trip distance, booking trends and vehicle performance to compare ride activity.'],
